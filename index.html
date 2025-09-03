@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login & Registration - LoanMate</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>LoanMate</h1>
+  </header>
+
+  <!-- Login Form -->
+  <section id="login-section">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <label for="loginUsername">Username:</label>
+      <input type="text" id="loginUsername" name="loginUsername" required>
+      
+      <label for="loginPassword">Password:</label>
+      <input type="password" id="loginPassword" name="loginPassword" required>
+      
+      <button type="submit">Login</button>
+      <p>Don't have an account? <a href="#" id="show-register">Register here</a></p>
+    </form>
+    <div id="login-error-message"></div>
+  </section>
+
+  <!-- Registration Form -->
+  <section id="register-section" style="display: none;">
+    <h2>Register</h2>
+    <form id="registerForm">
+      <label for="registerUsername">Username:</label>
+      <input type="text" id="registerUsername" name="registerUsername" required>
+      
+      <label for="registerPassword">Password:</label>
+      <input type="password" id="registerPassword" name="registerPassword" required>
+      
+      <label for="confirmPassword">Confirm Password:</label>
+      <input type="password" id="confirmPassword" name="confirmPassword" required>
+      
+      <button type="submit">Register</button>
+      <p>Already have an account? <a href="#" id="show-login">Login here</a></p>
+    </form>
+    <div id="register-error-message"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 LoanMate | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
